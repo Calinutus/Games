@@ -1,23 +1,21 @@
-🎮Random Python Games Collection🎮
+# Python Games Collection
 
-A collection of small, console and GUI-based games built with Python.
+A collection of classic console and GUI mini-games implemented in Python. The repository includes standalone implementations of Tic-Tac-Toe, Battleship, and Checkers focused on core game logic, state management, and user interaction.
 
-This project contains multiple mini-games developed using:
+## Key Details
 
-𖧋 Python 3
+* **Tic-Tac-Toe** (`Tic_Tac_Toe/`): Two-player turn-based board game with win and draw condition detection.
+* **Battleship** (`Battleship/`): Grid-based naval strategy game handling ship placement, coordinate targeting, and hit/miss tracking.
+* **Checkers** (`Checkers/`): Board game implementation supporting standard movement rules, piece captures, and turn validation.
+* Combines terminal-based applications and graphical interfaces built with Pygame and standard Python GUI libraries.
 
-𖧋 Console (terminal-based) applications
+## Tech Stack
 
-𖧋 GUI applications using:
+* Python 3, Pygame
 
-𖧋 Pygame 
+## Run Locally
 
-𖧋 Other basic Python GUI libraries
-
-Each game focuses on improving problem-solving skills, logic implementation, and user interaction
-
-❌⭕ Tic Tac Toe 
-
-⚓ Battleship
-
-♟ Checkers
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Calinutus/Games.git](https://github.com/Calinutus/Games.git)
+   cd Games
