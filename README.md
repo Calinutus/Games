@@ -19,3 +19,15 @@ A collection of classic console and GUI mini-games implemented in Python. The re
    ```bash
    git clone [https://github.com/Calinutus/Games.git](https://github.com/Calinutus/Games.git)
    cd Games
+   ```
+
+2. Install Pygame (required for GUI-based games):
+   ```bash
+   pip install pygame
+   ```
+
+3. Navigate to a game directory and run its main script:
+   ```bash
+   cd Tic_Tac_Toe
+   python main.py
+   ```
